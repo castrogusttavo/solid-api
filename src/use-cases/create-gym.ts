@@ -1,5 +1,5 @@
-import { Gym } from "@prisma/index";
 import { GymsRepository } from "@/repositories/gyms-repository";
+import { Gym } from "@prisma/client";
 
 interface CreateGymUseCaseRequest {
   title: string;

@@ -1,5 +1,5 @@
 import { GymsRepository } from "@/repositories/gyms-repository";
-import { Gym } from "@prisma/index";
+import { Gym } from "@prisma/client";
 
 interface FetchNearbyGymsUseCaseRequest {
   userLatitude: number;
