@@ -15,8 +15,11 @@ jobs:
           node-version: '25'
           cache: 'pnpm'
 
-      - run: corepack enable
+      - name: Install pnpm
+        run: npm install -g pnpm
 
-      - run: pnpm install --frozen-lockfile
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
 
-      - run: pnpm run test:unit
+      - name: Run unit tests
+        run: pnpm run test:unit
