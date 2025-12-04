@@ -1,4 +1,4 @@
-import { Gym, Prisma } from "@prisma/index";
+import { Gym, Prisma } from "@prisma/client";
 
 export interface FindManyNearbyParams {
   latitude: number;
